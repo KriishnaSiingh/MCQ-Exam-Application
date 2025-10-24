@@ -1,0 +1,139 @@
+What is the primary function of an operating system?
+A) To manage hardware resources
+B) To run web browsers
+C) To design software
+D) To create databases
+A
+
+What is a process in an operating system?
+A) A hardware component
+B) An executing program
+C) A storage device
+D) A network protocol
+B
+
+Which scheduling algorithm is preemptive?
+A) First-Come-First-Serve
+B) Round Robin
+C) Shortest Job Next
+D) None of the above
+B
+
+What does CPU stand for?
+A) Central Processing Unit
+B) Control Processing Unit
+C) Computer Power Unit
+D) Central Program Unit
+A
+
+What is the role of a file system?
+A) To manage memory
+B) To organize and store data
+C) To execute processes
+D) To handle network traffic
+B
+
+Which of these is a real-time operating system?
+A) Windows 10
+B) Linux
+C) VxWorks
+D) macOS
+C
+
+What is paging in memory management?
+A) Dividing memory into fixed-size blocks
+B) Running multiple processes
+C) Managing disk space
+D) Scheduling tasks
+A
+
+Which command is used to kill a process in Unix?
+A) kill
+B) terminate
+C) stop
+D) delete
+A
+
+What is a deadlock in OS?
+A) A process termination
+B) A situation where processes wait indefinitely
+C) A memory overflow
+D) A network failure
+B
+
+Which is not a state of a process?
+A) Running
+B) Waiting
+C) Terminated
+D) Debugging
+D
+
+What is the purpose of a semaphore?
+A) To manage memory
+B) To control access to shared resources
+C) To schedule processes
+D) To handle I/O operations
+B
+
+Which OS component handles interrupts?
+A) Kernel
+B) Shell
+C) File system
+D) Application
+A
+
+What is thrashing in OS?
+A) Excessive page faults
+B) Fast process execution
+C) Memory allocation
+D) Disk defragmentation
+A
+
+Which is a type of memory in OS?
+A) Virtual memory
+B) Network memory
+C) External memory
+D) Temporary memory
+A
+
+What does FIFO stand for in scheduling?
+A) First In First Out
+B) Fast Input First Output
+C) First In Final Out
+D) Final Input First Out
+A
+
+Which is a multi-user OS?
+A) MS-DOS
+B) Unix
+C) Windows 95
+D) None of these
+B
+
+What is the role of the scheduler?
+A) To manage files
+B) To allocate CPU time
+C) To store data
+D) To handle interrupts
+B
+
+Which is a disk scheduling algorithm?
+A) Round Robin
+B) SCAN
+C) FIFO
+D) SJF
+B
+
+What is a thread in OS?
+A) A lightweight process
+B) A hardware device
+C) A memory block
+D) A network packet
+A
+
+What is the purpose of virtual memory?
+A) To increase RAM capacity
+B) To manage CPU
+C) To handle I/O
+D) To run applications
+A

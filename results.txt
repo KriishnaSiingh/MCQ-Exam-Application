@@ -1,0 +1,14 @@
+kks,Computer Architecture and Parallel Processing,0/20
+aa,Computer Architecture and Parallel Processing,1/20
+test@gmail.com,Operating System,1/20
+test@gmail.com,Operating System,0/20
+ff,Operating System,0/20
+krishnasingh15kks@gmail.com,Operating System,0/20
+krishnasingh15kks@gmail.com,DSA,0/20
+qwerty,Computer Architecture and Parallel Processing,0/20
+krishnasingh15kks@gmail.com,Operating System,0/20
+qq,Data Structures and Algorithms,0/20
+qq,Computer Architecture and Parallel Processing,0/20
+qq,Data Structures and Algorithms,0/20
+qq,Artificial Intelligent,0/20
+qwertyuiop,Operating System,0/20

@@ -1,0 +1,139 @@
+What is the time complexity of linear search?
+A) O(n)
+B) O(log n)
+C) O(n^2)
+D) O(1)
+A
+
+What is a binary search tree?
+A) A linear data structure
+B) A hierarchical data structure
+C) A queue
+D) A stack
+B
+
+Which sorting algorithm has O(n log n) complexity?
+A) Bubble Sort
+B) Merge Sort
+C) Selection Sort
+D) Insertion Sort
+B
+
+What is the space complexity of quicksort?
+A) O(1)
+B) O(n)
+C) O(log n)
+D) O(n log n)
+C
+
+Which data structure uses LIFO?
+A) Queue
+B) Stack
+C) Linked List
+D) Tree
+B
+
+What is the worst-case time complexity of insertion sort?
+A) O(n)
+B) O(n^2)
+C) O(log n)
+D) O(1)
+B
+
+What is a graph traversal algorithm?
+A) DFS
+B) Linear Search
+C) Binary Search
+D) Bubble Sort
+A
+
+Which is not a type of linked list?
+A) Singly Linked List
+B) Doubly Linked List
+C) Circular Linked List
+D) Binary Linked List
+D
+
+What is the time complexity of heap sort?
+A) O(n log n)
+B) O(n^2)
+C) O(log n)
+D) O(n)
+A
+
+What does DSA stand for?
+A) Data Structure Algorithm
+B) Dynamic System Analysis
+C) Data Storage Array
+D) Digital Signal Analysis
+A
+
+Which is a dynamic data structure?
+A) Array
+B) Linked List
+C) Stack
+D) Queue
+B
+
+What is the purpose of hashing?
+A) To sort data
+B) To search data efficiently
+C) To manage memory
+D) To traverse graphs
+B
+
+Which algorithm uses divide and conquer?
+A) Linear Search
+B) Quick Sort
+C) Bubble Sort
+D) Selection Sort
+B
+
+What is a priority queue?
+A) A FIFO queue
+B) A queue with priority elements
+C) A LIFO queue
+D) A circular queue
+B
+
+What is the time complexity of Dijkstra's algorithm?
+A) O(V^2)
+B) O(n)
+C) O(log n)
+D) O(n^2)
+A
+
+Which is a self-balancing binary search tree?
+A) AVL Tree
+B) Binary Tree
+C) Linked List
+D) Array
+A
+
+What is the space complexity of merge sort?
+A) O(1)
+B) O(n)
+C) O(log n)
+D) O(n log n)
+B
+
+Which sorting algorithm is stable?
+A) Quick Sort
+B) Merge Sort
+C) Heap Sort
+D) Selection Sort
+B
+
+What is a cycle in a graph?
+A) A path that starts and ends at the same vertex
+B) A linear sequence
+C) A tree structure
+D) A queue
+A
+
+What is the time complexity of binary search?
+A) O(n)
+B) O(log n)
+C) O(n^2)
+D) O(1)
+B

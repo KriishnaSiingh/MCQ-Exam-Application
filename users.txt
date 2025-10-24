@@ -1,0 +1,11 @@
+krishna,cse,c,lko,111,kks,qwerty
+Krishna Singh,CSE,C,Sector-7 Ansal, Awadh Vihar Yojna, Golf City, Lucknow,7753072447,krishnasingh15kks@gmail.com,qwerty
+Krishna Singh,CSE,C,Lucknow,123456789,abc,qwerty
+kk,Cse,c,lko,11,aa,123
+ff,ff,ff,ff,ff,ff,ff
+Krishna Singh,CSE,C,Lucknow,7753072447,krishnasingh15kks@gmail.com,123
+aaa,aa,aa,aa,aa,aaa,aaa
+Krishna,CSE,C,Lucknow,123,qwerty,123
+Krishna Singh,CSE,C,Sector 7 Golf City, Lucknow,7753072447,krishnasingh15@gmail.com,123
+qq,qq,qq,qq,qq,qq,qq
+qwerty,cse,c,lko,123,qwertyuiop,123

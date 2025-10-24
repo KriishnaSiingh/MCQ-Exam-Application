@@ -1,0 +1,139 @@
+What is Artificial Intelligence?
+A) Human intelligence
+B) Machine intelligence
+C) Software design
+D) Hardware development
+B
+
+Which algorithm is used in AI for search?
+A) Linear Search
+B) A* Search
+C) Bubble Sort
+D) Merge Sort
+B
+
+What is a neural network?
+A) A computer network
+B) A model inspired by the human brain
+C) A database system
+D) A sorting algorithm
+B
+
+Which is a supervised learning algorithm?
+A) K-Means
+B) Linear Regression
+C) DBSCAN
+D) PCA
+B
+
+What is the purpose of a decision tree?
+A) To classify data
+B) To store data
+C) To manage memory
+D) To process images
+A
+
+Which is an unsupervised learning technique?
+A) Support Vector Machine
+B) K-Means Clustering
+C) Linear Regression
+D) Logistic Regression
+B
+
+What does NLP stand for?
+A) Neural Learning Process
+B) Natural Language Processing
+C) Network Learning Protocol
+D) Non-Linear Programming
+B
+
+Which is a reinforcement learning algorithm?
+A) Q-Learning
+B) K-Nearest Neighbors
+C) Decision Tree
+D) Naive Bayes
+A
+
+What is the role of a feature in AI?
+A) To store data
+B) To represent input variables
+C) To process output
+D) To manage hardware
+B
+
+Which is a type of AI?
+A) Weak AI
+B) Strong AI
+C) Super AI
+D) All of the above
+D
+
+What is overfitting in machine learning?
+A) Underfitting the model
+B) Fitting the model too closely to training data
+C) Ignoring training data
+D) Optimizing hardware
+B
+
+Which metric is used to evaluate classification?
+A) Mean Squared Error
+B) Accuracy
+C) Variance
+D) Standard Deviation
+B
+
+What is a convolutional neural network used for?
+A) Text processing
+B) Image recognition
+C) Data storage
+D) Network security
+B
+
+Which is a type of activation function?
+A) ReLU
+B) FIFO
+C) LIFO
+D) Heap
+A
+
+What is the goal of AI optimization?
+A) To minimize errors
+B) To maximize hardware use
+C) To increase data size
+D) To reduce network speed
+A
+
+Which is a deep learning framework?
+A) TensorFlow
+B) MySQL
+C) Apache
+D) Hadoop
+A
+
+What is a bias in neural networks?
+A) A random error
+B) An adjustable parameter
+C) A hardware issue
+D) A data loss
+B
+
+Which technique is used for dimensionality reduction?
+A) PCA
+B) Linear Search
+C) Quick Sort
+D) Hashing
+A
+
+What is the purpose of backpropagation?
+A) To forward data
+B) To adjust weights in neural networks
+C) To store data
+D) To manage I/O
+B
+
+Which is an example of strong AI?
+A) Siri
+B) Self-driving cars
+C) General AI (not yet achieved)
+D) Chatbots
+C

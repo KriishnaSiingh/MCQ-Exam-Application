@@ -1,0 +1,139 @@
+What is the basic building block of a CPU?
+A) Register
+B) Bus
+C) ALU
+D) Cache
+C
+
+What does ALU stand for?
+A) Arithmetic Logic Unit
+B) Advanced Logic Unit
+C) Arithmetic Learning Unit
+D) Advanced Learning Unit
+A
+
+Which component stores data temporarily?
+A) RAM
+B) ROM
+C) Hard Disk
+D) CPU
+A
+
+What is pipelining in CPU?
+A) Overclocking the processor
+B) Overlapping instruction execution
+C) Storing data
+D) Managing memory
+B
+
+Which is a parallel processing technique?
+A) Single Instruction Single Data
+B) Multiple Instruction Multiple Data
+C) Single Thread
+D) Sequential Execution
+B
+
+What is the role of a cache memory?
+A) To store permanent data
+B) To speed up data access
+C) To manage I/O
+D) To process instructions
+B
+
+Which bus transfers data between CPU and memory?
+A) Address Bus
+B) Data Bus
+C) Control Bus
+D) I/O Bus
+B
+
+What is the clock speed measured in?
+A) Hertz
+B) Bytes
+C) Bits
+D) Watts
+A
+
+Which is a type of parallel architecture?
+A) SIMD
+B) SISO
+C) MISO
+D) None
+A
+
+What is Amdahl's Law related to?
+A) Memory management
+B) Parallel processing speedup
+C) CPU design
+D) Network latency
+B
+
+What does RISC stand for?
+A) Reduced Instruction Set Computer
+B) Rapid Instruction Set Computer
+C) Reduced Integrated Set Computer
+D) Rapid Integrated Set Computer
+A
+
+Which component controls the flow of data?
+A) Control Unit
+B) ALU
+C) Register
+D) Cache
+A
+
+What is the purpose of multi-core processors?
+A) To increase storage
+B) To improve parallel performance
+C) To reduce power consumption
+D) To manage I/O
+B
+
+Which is a SIMD instruction set?
+A) x86
+B) SSE
+C) ARM
+D) MIPS
+B
+
+What is the role of a bus in computer architecture?
+A) To store data
+B) To transfer data between components
+C) To process instructions
+D) To manage memory
+B
+
+Which is a type of memory hierarchy?
+A) CPU, GPU, RAM
+B) Cache, RAM, Hard Disk
+C) ALU, Control Unit, Register
+D) Bus, I/O, Network
+B
+
+What is Flynn's Taxonomy?
+A) CPU design classification
+B) Parallel computing classification
+C) Memory management
+D) I/O handling
+B
+
+Which component executes instructions?
+A) Memory
+B) ALU
+C) Bus
+D) Cache
+B
+
+What is the purpose of a pipeline stall?
+A) To speed up execution
+B) To resolve data hazards
+C) To increase memory
+D) To manage I/O
+B
+
+Which is a parallel programming model?
+A) OpenMP
+B) Single Thread
+C) Sequential
+D) I/O Model
+A
